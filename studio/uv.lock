@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.12.*"
 
 [[package]]
@@ -97,71 +97,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/43/65/318323f98dbee45d42dff61d8f047181bc6f2268a9068cfad035a46be5af/beautifulsoup4-4.15.0.tar.gz", hash = "sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7", size = 632571, upload-time = "2026-06-07T16:44:20.453Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/88/c6/92fcd42f1ba33e1184263f25bfabf3d27c383410470f169e4b8163bf9c17/beautifulsoup4-4.15.0-py3-none-any.whl", hash = "sha256:d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9", size = 109924, upload-time = "2026-06-07T16:44:21.566Z" },
-]
-
-[[package]]
-name = "learnontheroad-studio"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "beautifulsoup4" },
-    { name = "cryptography" },
-    { name = "espeakng-loader" },
-    { name = "filelock" },
-    { name = "github-copilot-sdk" },
-    { name = "httpx" },
-    { name = "lameenc" },
-    { name = "mutagen" },
-    { name = "numpy" },
-    { name = "onnxruntime", marker = "sys_platform == 'win32'" },
-    { name = "phonemizer-fork" },
-    { name = "pillow" },
-    { name = "pydantic" },
-    { name = "pyyaml" },
-    { name = "qrcode" },
-    { name = "sherpa-onnx" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "mypy" },
-    { name = "pytest" },
-    { name = "pytest-cov" },
-    { name = "ruff" },
-    { name = "types-beautifulsoup4" },
-    { name = "types-pyyaml" },
-    { name = "types-qrcode" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "beautifulsoup4", specifier = ">=4.12" },
-    { name = "cryptography", specifier = ">=44" },
-    { name = "espeakng-loader", specifier = ">=0.2.4,<0.3" },
-    { name = "filelock", specifier = ">=3.20" },
-    { name = "github-copilot-sdk", specifier = ">=1.0.35,<2" },
-    { name = "httpx", specifier = ">=0.28" },
-    { name = "lameenc", specifier = ">=1.7" },
-    { name = "mutagen", specifier = ">=1.47" },
-    { name = "numpy", specifier = ">=2.1" },
-    { name = "onnxruntime", marker = "sys_platform == 'win32'", specifier = ">=1.32.0,<2" },
-    { name = "phonemizer-fork", specifier = ">=3.3.2,<4" },
-    { name = "pillow", specifier = ">=11" },
-    { name = "pydantic", specifier = ">=2.10" },
-    { name = "pyyaml", specifier = ">=6" },
-    { name = "qrcode", specifier = ">=8" },
-    { name = "sherpa-onnx", specifier = "==2.0.3" },
-]
-
-[package.metadata.requires-dev]
-dev = [
-    { name = "mypy", specifier = ">=1.13" },
-    { name = "pytest", specifier = ">=8.3" },
-    { name = "pytest-cov", specifier = ">=6.0" },
-    { name = "ruff", specifier = ">=0.8" },
-    { name = "types-beautifulsoup4" },
-    { name = "types-pyyaml" },
-    { name = "types-qrcode" },
 ]
 
 [[package]]
@@ -503,6 +438,71 @@ wheels = [
 ]
 
 [[package]]
+name = "learnontheroad-studio"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "beautifulsoup4" },
+    { name = "cryptography" },
+    { name = "espeakng-loader" },
+    { name = "filelock" },
+    { name = "github-copilot-sdk" },
+    { name = "httpx" },
+    { name = "lameenc" },
+    { name = "mutagen" },
+    { name = "numpy" },
+    { name = "onnxruntime", marker = "sys_platform == 'win32'" },
+    { name = "phonemizer-fork" },
+    { name = "pillow" },
+    { name = "pydantic" },
+    { name = "pyyaml" },
+    { name = "qrcode" },
+    { name = "sherpa-onnx" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "pytest-cov" },
+    { name = "ruff" },
+    { name = "types-beautifulsoup4" },
+    { name = "types-pyyaml" },
+    { name = "types-qrcode" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "beautifulsoup4", specifier = ">=4.12" },
+    { name = "cryptography", specifier = ">=44" },
+    { name = "espeakng-loader", specifier = ">=0.2.4,<0.3" },
+    { name = "filelock", specifier = ">=3.20" },
+    { name = "github-copilot-sdk", specifier = ">=1.0.35,<2" },
+    { name = "httpx", specifier = ">=0.28" },
+    { name = "lameenc", specifier = ">=1.7" },
+    { name = "mutagen", specifier = ">=1.47" },
+    { name = "numpy", specifier = ">=2.1" },
+    { name = "onnxruntime", marker = "sys_platform == 'win32'", specifier = ">=1.32.0,<2" },
+    { name = "phonemizer-fork", specifier = ">=3.3.2,<4" },
+    { name = "pillow", specifier = ">=11" },
+    { name = "pydantic", specifier = ">=2.10" },
+    { name = "pyyaml", specifier = ">=6" },
+    { name = "qrcode", specifier = ">=8" },
+    { name = "sherpa-onnx", specifier = "==2.0.3" },
+]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "mypy", specifier = ">=1.13" },
+    { name = "pytest", specifier = ">=8.3" },
+    { name = "pytest-cov", specifier = ">=6.0" },
+    { name = "ruff", specifier = ">=0.8" },
+    { name = "types-beautifulsoup4" },
+    { name = "types-pyyaml" },
+    { name = "types-qrcode" },
+]
+
+[[package]]
 name = "librt"
 version = "0.17.0"
 source = { registry = "https://pypi.org/simple" }
@@ -812,14 +812,14 @@ wheels = [
 
 [[package]]
 name = "qrcode"
-version = "8.2"
+version = "8.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "colorama", marker = "sys_platform == 'win32'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/8f/b2/7fc2931bfae0af02d5f53b174e9cf701adbb35f39d69c2af63d4a39f81a9/qrcode-8.2.tar.gz", hash = "sha256:35c3f2a4172b33136ab9f6b3ef1c00260dd2f66f858f24d88418a015f446506c", size = 43317, upload-time = "2025-05-01T15:44:24.726Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/36/c6/bc72f854906221b32dabed4c1b4b8647870356aeb62b54e3d00758abbd72/qrcode-8.3.1.tar.gz", hash = "sha256:1cfeaea9b4412af65ed8a9975473e892d00e6e2fee81fa1ba2d4c6e75a103760", size = 61293, upload-time = "2026-12-16T22:31:55.918Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dd/b8/d2d6d731733f51684bbf76bf34dab3b70a9148e8f2cef2bb544fccec681a/qrcode-8.2-py3-none-any.whl", hash = "sha256:16e64e0716c14960108e85d853062c9e8bba5ca8252c0b4d0231b9df4060ff4f", size = 45986, upload-time = "2025-05-01T15:44:22.781Z" },
+    { url = "https://files.pythonhosted.org/packages/cb/3b/1d8a6af6db744ba52478a23957c081691a16276bd81543abf99635b64ad1/qrcode-8.3.1-py3-none-any.whl", hash = "sha256:2676ce398e63997f1b56398940dd7371188de4953c6443f42f4d039f17a0f905", size = 68622, upload-time = "2026-12-16T22:31:54.3Z" },
 ]
 
 [[package]]
