@@ -11,7 +11,7 @@ dependencies = [
     "pydantic>=2.10",
     "Pillow>=11",
     "numpy>=2.1",
-    "sherpa-onnx==2.0.3",
+    "sherpa-onnx==2.0.4",
     "espeakng-loader>=0.2.4,<0.3",
     "phonemizer-fork>=3.3.2,<4",
     "onnxruntime>=1.32.0,<2; sys_platform == 'win32'",
